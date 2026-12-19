@@ -1,8 +1,8 @@
 # Besiege Sand
 
-<img src="Sand/Resources/Thumbnail.png" alt="thumbnail" width="200" align="right">
+<img src="Sand/Resources/Thumbnail.png" alt="Besiege Sand mod logo" width="200" align="right">
 
-Sand for [Besiege](https://store.steampowered.com/app/346010/Besiege/).
+A sand mod for [Besiege](https://store.steampowered.com/app/346010/Besiege/).
 Multiple materials available with different behaviors and looks: sand, wet sand, dust, snow, gravel, mud and glue.
 You can use the built-in paint tool to place the materials in any Besiege level.
 Machines drive on it and their wheels press ruts into it, blades plough it aside, and explosions blow craters in it.
