@@ -14,6 +14,8 @@ To save or load you should use the buttons on the mod's UI/HUD (see the screensh
 **[UI Factory](https://steamcommunity.com/sharedfiles/filedetails/?id=2913469777)** (workshop item `2913469777`) is strongly recommended.
 Without it the sand panel is a plainer one, but everything should still work.
 
+**[Subscribe on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3816760868)**
+
 <br clear="right">
 
 ## Install
